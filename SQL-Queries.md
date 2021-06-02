@@ -15,5 +15,9 @@ Course varchar(50)
 
 // INSERT INTO
 
+//
+SELECT * FROM ITStudents
+WHERE Course IN ('Java', 'SQL', 'Selenium');
+
 
 
