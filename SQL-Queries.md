@@ -41,6 +41,9 @@ VALUES (106, 'shah', 'R',30, 'Male','SQL');
 INSERT INTO ITStudents
 VALUES (107, 'Ash', 'Roy',35, 'Male','SQL');
 
+INSERT INTO ITStudents
+VALUES (108, 'Ridh', 'Kapoor',35, 'Male','SQL');
+
 
 --5. SELECT ALL RECORDS
 SELECT * FROM ITStudents
@@ -77,6 +80,37 @@ ORDER BY AGE DESC;
 UPDATE ITStudents
 SET LastName= 'Schmidt', Course= 'Java'
 WHERE FirstName= 'Shah';
+
+--15. DELETE 
+DELETE FROM ITStudents WHERE FirstName='Ridh';
+
+--16. SELECT TOP
+SELECT TOP 3 * FROM ITStudents;
+
+--17. MIN , ALIAS
+SELECT MIN(Age) AS youngestStudent
+FROM ITStudents;
+
+--18. SUM()
+SELECT SUM(Age)
+FROM ITStudents;
+
+--19. WILDCARDS LIKE
+SELECT * FROM ITStudents
+WHERE FirstName LIKE 'a%';
+
+SELECT * FROM ITStudents
+WHERE FirstName LIKE 'r%j';
+
+SELECT * FROM ITStudents
+WHERE FirstName LIKE 'a__%';
+
+SELECT * FROM ITStudents
+WHERE FirstName LIKE '_h%';
+
+SELECT * FROM ITStudents
+WHERE Course LIKE '[j-s]%';
+
 
 
 
