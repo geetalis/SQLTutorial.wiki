@@ -35,6 +35,12 @@ VALUES (104, 'Yash', 'Roy',26, 'Male','Manual QA');
 INSERT INTO ITStudents
 VALUES (105, 'priti', 'D',25, 'Female','Python');
 
+INSERT INTO ITStudents
+VALUES (106, 'shah', 'R',30, 'Male','SQL');
+
+INSERT INTO ITStudents
+VALUES (107, 'Ash', 'Roy',35, 'Male','SQL');
+
 
 --5. SELECT ALL RECORDS
 SELECT * FROM ITStudents
@@ -51,6 +57,28 @@ SELECT * FROM ITStudents WHERE FirstName = 'Prisha' OR FirstName ='Priti'
 --9. SELECT USING  WHERE , IN
 SELECT * FROM ITStudents
 WHERE Course IN ('Java', 'SQL', 'Selenium');
+
+--10. SELECT USING  WHERE , NOT IN
+SELECT * FROM ITStudents
+WHERE Course NOT IN ('Java', 'SQL', 'Selenium');
+
+--11. SELECT USING  WHERE , BETWEEN
+SELECT * FROM ITStudents
+WHERE Age BETWEEN 20 AND 25
+
+--12. SELECT DISTINCT 
+SELECT DISTINCT Course FROM ITStudents;
+
+--13. SELECT ORDER BY
+SELECT * FROM ITStudents
+ORDER BY AGE DESC;
+
+--14. UPDATE
+UPDATE ITStudents
+SET LastName= 'Schmidt', Course= 'Java'
+WHERE FirstName= 'Shah';
+
+
 
 
 
