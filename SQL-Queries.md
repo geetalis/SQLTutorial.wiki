@@ -11,6 +11,13 @@ LastName varchar(50),
 Age int,
 Gender varchar(20),
 Course varchar(50)
+);
+
+CREATE TABLE StudentCourse(
+StudentID int,
+CourseID varchar(20),
+CourseName varchar(50),
+TrainerName varchar(50)
 )
 
 --3. INSERT INTO SPECIFIC COLUMNS
@@ -42,7 +49,28 @@ INSERT INTO ITStudents
 VALUES (107, 'Ash', 'Roy',35, 'Male','SQL');
 
 INSERT INTO ITStudents
-VALUES (108, 'Ridh', 'Kapoor',35, 'Male','SQL');
+VALUES (108, 'Ridh', 'Kapoor',35, 'Male','Angular JS');
+
+INSERT INTO StudentCourse
+VALUES (101, 'JAV1', 'Java', 'Geetali');
+
+INSERT INTO StudentCourse
+VALUES (null, 'JAVSCRIPT1', 'JAvascript', 'Rishi');
+
+INSERT INTO StudentCourse
+VALUES (102, 'SEL1', 'Selenium', 'Geetali');
+
+INSERT INTO StudentCourse
+VALUES (103, 'JAV1', 'Java', 'Geetali');
+
+INSERT INTO StudentCourse
+VALUES (104, 'QA1', 'Java', 'Ravi');
+
+INSERT INTO StudentCourse
+VALUES (106, 'SQL1', 'SQL', 'Ravi');
+
+INSERT INTO StudentCourse
+VALUES (107, 'SQL1', 'SQL', 'Ravi');
 
 
 --5. SELECT ALL RECORDS
@@ -122,6 +150,8 @@ ADD COLUMN Age int;
 --20. ALTER TABLE MODIFY COLUMN
 ALTER TABLE ITStudents
 ALTER COLUMN FirstName varchar(50);
+
+--21. 
 
 
 
