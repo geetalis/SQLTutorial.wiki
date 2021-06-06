@@ -151,7 +151,53 @@ ADD COLUMN Age int;
 ALTER TABLE ITStudents
 ALTER COLUMN FirstName varchar(50);
 
---21. 
+--21. GROUP BY , ALIAS
+select count(studentID) as total,coursename
+from STUDENTCOURSE group by coursename
+
+--22. GROUP BY, ALIAS, ORDER BY
+select count(studentID) as total,coursename
+from STUDENTCOURSE group by coursename
+order by count(studentID) DESC
+
+--23. GROUP BY , HAVING
+SELECT COUNT(studentID), coursename
+FROM STUDENTCOURSE 
+GROUP BY coursename
+HAVING COUNT(studentID) > 1;
+
+--24. SP_help - to know the table description
+sp_help STUDENTCOURSE 
+
+--25. Create Stored Procedure
+
+create procedure dbo.spStudent_GetAllDetails
+as
+	BEGIN
+	SELECT STUDENTID, FIRSTNAME FROM ITStudent;
+	END
+
+--26. Execute the stored procedure
+EXEC dbo.spStudent_GetAllDetails
+
+--27. INNER JOIN
+ select ITStudent.StudentID,ITStudent.FirstName,StudentCourse.CourseName,StudentCourse.TrainerName 
+  from ITStudent inner join StudentCourse on ITStudent.StudentID = StudentCourse.StudentID
+
+--28. LEFT OUTER JOIN / LEFT JOIN
+select ITStudent.StudentID,ITStudent.FirstName,StudentCourse.CourseName,StudentCourse.TrainerName 
+  from ITStudent left join StudentCourse on ITStudent.StudentID = StudentCourse.StudentID
+
+--29. RIGHT OUTER JOIN / RIGHT JOIN
+select ITStudent.StudentID,ITStudent.FirstName,StudentCourse.CourseName,StudentCourse.TrainerName 
+  from ITStudent right join StudentCourse on ITStudent.StudentID = StudentCourse.StudentID
+
+--30. FULL OUTER JOIN / FULL JOIN
+select ITStudent.StudentID,ITStudent.FirstName,StudentCourse.CourseName,StudentCourse.TrainerName 
+  from ITStudent full outer join StudentCourse on ITStudent.StudentID = StudentCourse.StudentID
+
+
+
 
 
 
