@@ -1,9 +1,9 @@
 Welcome to the SQLTutorial wiki!
 
-// Create a Database
+--1. Create a Database
 CREATE DATABASE SQLTutorial
 
-// Create a Table
+--2. Create a Table
 CREATE TABLE ITStudents(
 StudentID int,
 FirstName varchar(50),
@@ -13,9 +13,42 @@ Gender varchar(20),
 Course varchar(50)
 )
 
-// INSERT INTO
+--3. INSERT INTO SPECIFIC COLUMNS
 
-//
+INSERT INTO ITStudents (StudentID,FirstName, LastName, Gender, Course)
+VALUES (100, 'Geetali', 'Som', Female,'Automation QA');
+
+--4. INSERT INTO ALL COLUMNS
+
+INSERT INTO ITStudents
+VALUES (101, 'Prisha', 'C',22, 'Female','Java');
+
+INSERT INTO ITStudents
+VALUES (102, 'Mishti', 'Sen',24, 'Female','Selenium');
+
+INSERT INTO ITStudents
+VALUES (103, 'Raj', 'Gupta',28, 'Male','Java');
+
+INSERT INTO ITStudents
+VALUES (104, 'Yash', 'Roy',26, 'Male','Manual QA');
+
+INSERT INTO ITStudents
+VALUES (105, 'priti', 'D',25, 'Female','Python');
+
+
+--5. SELECT ALL RECORDS
+SELECT * FROM ITStudents
+
+--6. SELECT USING WHERE
+SELECT * FROM ITStudents WHERE FirstName = 'Prisha'
+
+--7. SELECT USING WHERE , AND
+SELECT * FROM ITStudents WHERE FirstName = 'Prisha' AND LastName ='C'
+
+--8. SELECT USING  WHERE , OR
+SELECT * FROM ITStudents WHERE FirstName = 'Prisha' OR FirstName ='Priti'
+
+--9. SELECT USING  WHERE , IN
 SELECT * FROM ITStudents
 WHERE Course IN ('Java', 'SQL', 'Selenium');
 
